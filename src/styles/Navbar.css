@@ -1,0 +1,33 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav_items{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 40px;
+}
+
+.mobile-item{
+    display: none;
+}
+
+
+
+@media screen and (max-width: 799px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .mobile-item {
+        display: block;
+    }
+
+}
+
+.profileLogo{
+    width: 40%;
+    height: 40%;
+}

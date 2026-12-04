@@ -1,0 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit:wght@100..900&display=swap');
+
+.googleLogo{
+  height: 15px;
+  width: 20px;
+}
+
+.heading1 {
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 50px;
+  line-height: 140%;
+  letter-spacing: -2%;
+}
+
+.heading2{
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 40px;
+  line-height: 110%;
+  letter-spacing: -2.5%;
+}
+
+.heading3{
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: -2%;
+}
+
+
+.heading4{
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 140%;
+  letter-spacing: -2.5%;
+}
+
+.paragraph1{
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: -2.5%;
+}
+
+.paragraph2{
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: -1%;
+}
+
+.caption1{
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: -2%;
+}
+
+.caption2{
+  font-family: 'Outfit', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0%;
+}
+
+.display1{
+  font-family: 'Caprasimo', serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+  line-height: 92%;
+  letter-spacing: -3%;
+}
+
+.display2{
+  font-family: 'Caprasimo', serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+  line-height: 92%;
+  letter-spacing: -3%;
+}
+
+.accent1{
+  color: #0248AA;
+}
+
+.accent2{
+  color: #496D4A
+}
+
+.accent3{
+  color: #DE712C
+}
+
+.accent4{
+  color: #772E9B
+}
+
+.accent5{
+  color: #FFC800
+}
+
+.accent6{
+  color: #000000
+}
+
+.accent7{
+  color: #F7F7F7
+}
+
+.body1{
+  color: #2C2825
+}
+
+.caption {
+  color: #575757
+}
+
+.headline{
+  color: #171615
+}
+
+.body2{
+  color: #000000
+}
+
+.divider{
+  color: #595959;
+  width: 100%;
+  
+}
+
+.link{
+  color: #2C2825
+}
+
+.btn-yellow{
+  background-color: #FFC800;
+  color: #000000;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 8px 12px 6px;
+  border-radius: 4px;
+  width: 25%;
+}
+
+.content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  gap: 20px;
+}
+
+.caraousel{
+  display: flex;
+  gap: 20px;
+  padding: 40px 0px 50px 75px;
+  align-items: center;
+  justify-content: center;
+}
+
+.title{
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 40px;
+}
+
+.what-we-do{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 100px;
+}
+
+.section1{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+}
+
+.section1-text{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.work-with-us{
+  padding: 174px 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.about{
+  display: flex;
+  justify-content: start;
+  padding: 0px 126px 0px 80px
+}
+
+.about-text{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 30px;
+  padding: 0px 100px 0px 0px
+}
+
+.about-owner{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.about-image{
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+}
+
+@media screen and (min-width: 1200px) {
+  .heading1 {
+    font-size: 50px;
+    line-height: 110%;
+    letter-spacing: -2%;
+  }
+
+  .heading2 {
+    font-size: 40px;
+    line-height: 110%;
+    letter-spacing: -2.5%;
+  }
+
+  .heading3 {
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: -2%;
+  }
+
+  .heading4 {
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+  }
+
+  .paragraph1 {
+    font-size: 17px;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+  }
+
+  .paragraph2 {
+    font-size: 24px;
+    line-height: 140%;
+    letter-spacing: -1%;
+  }
+
+  .caption1 {
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: -2%;
+  }
+
+  .caption2 {
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: 0%;
+  }
+
+  .display1 {
+    font-size: 30px;
+    line-height: 92%;
+    letter-spacing: -3%;
+  }
+
+}
+
+@media screen and (min-width: 800px) and (max-width: 1199px) {
+  .heading1 {
+    font-size: 45px;
+    line-height: 110%;
+    letter-spacing: -2%;
+  }
+
+  .heading2 {
+    font-size: 36px;
+    line-height: 110%;
+    letter-spacing: -2.5%;
+  }
+
+  .heading3 {
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: -2%;
+  }
+
+  .heading4 {
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+  }
+
+  .paragraph1 {
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+  }
+
+  .paragraph2 {
+    font-size: 22px;
+    line-height: 140%;
+    letter-spacing: -1%;
+  }
+
+  .caption1 {
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 2%;
+  }
+
+  .caption2 {
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0%;
+  }
+
+  .display1 {
+    font-size: 28px;
+    line-height: 92%;
+    letter-spacing: -3%;
+  }
+}
+
+@media screen and (max-width: 799px) {
+  .heading1 {
+    font-size: 36px;
+    line-height: 110%;
+    letter-spacing: -2%;
+  }
+
+  .heading2 {
+    font-size: 24px;
+    line-height: 110%;
+    letter-spacing: -2.5%;
+  }
+
+  .heading3 {
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: -2%;
+  }
+
+  .heading4 {
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+  }
+
+  .paragraph1 {
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: -2.5%;
+  }
+
+  .paragraph2 {
+    font-size: 18px;
+    line-height: 140%;
+  }
+}

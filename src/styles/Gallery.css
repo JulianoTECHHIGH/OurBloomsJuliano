@@ -1,0 +1,25 @@
+.galleryContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 0px 0px 0px 100px;
+}
+
+.gallery-items{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 20px;
+}
+
+.gallery-img{
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+.divider{
+    color: #595959;
+    width: 100%;
+}
