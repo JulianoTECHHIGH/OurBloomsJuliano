@@ -3,7 +3,7 @@ import '../App.css'
 import '../styles/MainSignup.css'
 import i1 from '../assets/googleLogo.png'
 import i2 from '../assets/background.png'
-import {Link} from 'react-router-dom'
+import {Link} from 'react-router'
 
 function MainSignup(){
     const [username, setUserName] = useState('')
@@ -19,7 +19,7 @@ function MainSignup(){
             <div className="Sign-in-with-button">
                 <button className="Sign-in-with-google" type="button">Sign in with google</button>
                 <div className="google">
-                    <img src={i1} alt="google"></img>
+                    <img className="google-logo" src={i1} alt="google"></img>
                 </div>
             </div>
             <div className="heading1">OR</div>

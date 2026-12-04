@@ -1,5 +1,129 @@
+.signup-form {
+    box-sizing: border-box;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 76px);
+    min-height: calc(100dvh - 76px);
+    padding: 20px 0;
+}
+
 .background-image{
     position: absolute;
-    
+    inset: 0;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
+}
+
+.Background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.About-us a,
+.About-us a:visited,
+.About-us a:hover,
+.About-us a:active,
+.About-us a:focus {
+    font-family: "Hanuman", serif;
+    text-decoration: none;
+    color: black;
+}
+
+.Sign-in-with-button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.Signup-container {
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(14px, 3vh, 20px);
+    width: min(92%, 460px);
+    margin: 0 auto;
+    padding: clamp(20px, 5vw, 32px);
+    border: 1px solid #eee9df;
+    border-radius: 16px;
+    background: transparent;
+}
+
+.Sign-in-with-google {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 48px;
+    border-radius: 10px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.google {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.google-logo {
+    padding-top: 2px;
+    width: 32px;
+    height: 25px;
+}
+
+.Form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: transparent;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    border: none;
+    padding:none;
+    background-color: transparent;
+    
+}
+
+.inputs input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 48px;
+    border:none;
+    border-bottom:1px solid black;
+    font: inherit;
+    background-color: transparent;
+}
+
+.About-us {
+    font-family: 'Hanuman', sans-serif;
+    display: inline-block;
+    background-color: #FFC800;
+    border-radius: 8px;
+    text-decoration: none;
+    color: black;
+    width: auto;
+    padding: 12px 24px;
 }

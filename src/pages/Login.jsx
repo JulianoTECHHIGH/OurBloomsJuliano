@@ -1,16 +1,9 @@
-import Header from '../components/Header'
-import Title from '../components/Title'
-import i1 from '../assets/profileimgs/image 2.png'
-
-
+import MainLogin from "./components/MainLogin"
 
 function Login(){
     return(
         <>
-        <Header/>
-
-
-
+        <MainLogin/>
         </>
 
     )
