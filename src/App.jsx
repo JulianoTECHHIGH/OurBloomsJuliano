@@ -6,6 +6,7 @@ import About from './pages/About.jsx'
 import Gallery from './pages/Gallery.jsx'
 import Signup from './pages/Signup.jsx'
 import Login from './pages/Login.jsx'
+import ForgotPass from './pages/ForgotPass.jsx'
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <Route path="/gallery" element ={<Gallery />}/>
         <Route path="/signup" element = {<Signup />}/>
         <Route path="/login" element = {<Login />}/>
+        <Route path="/forgot-password" element = {<ForgotPass />}/>
       </Routes>
     </>
   )

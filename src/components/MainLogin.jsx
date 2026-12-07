@@ -27,7 +27,7 @@ function MainLogin(){
                     </div>
                 </div>
                 <div className="linkOrganization">
-                        <div className="paragraph1"><Link to="/signup"> Forgot your password? </Link></div>
+                        <div className="paragraph1"><Link to="/forgot-password"> Forgot your password? </Link></div>
                         <div className="paragraph1">Don't have an account? <Link to="/signup"> Create One!</Link></div>
                     </div>
                     <button className="About-us" type="submit">LOGIN</button>
