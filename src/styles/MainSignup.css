@@ -1,3 +1,10 @@
+.linkOrganization{
+    display: flex;
+    justify-content: center;
+    align-items: row;
+}
+
+
 .signup-form {
     box-sizing: border-box;
     position: relative;

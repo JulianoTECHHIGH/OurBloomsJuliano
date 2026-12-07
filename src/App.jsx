@@ -5,7 +5,7 @@ import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Gallery from './pages/Gallery.jsx'
 import Signup from './pages/Signup.jsx'
-
+import Login from './pages/Login.jsx'
 
 function App() {
   return (
@@ -16,6 +16,7 @@ function App() {
         <Route path="/about" element ={<About />}/>
         <Route path="/gallery" element ={<Gallery />}/>
         <Route path="/signup" element = {<Signup />}/>
+        <Route path="/login" element = {<Login />}/>
       </Routes>
     </>
   )

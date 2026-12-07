@@ -17,7 +17,7 @@ function MainSignup(){
         <div className="Signup-container">
             <div className="heading1">SIGN UP</div>
             <div className="Sign-in-with-button">
-                <button className="Sign-in-with-google" type="button">Sign in with google</button>
+                <button className="Sign-in-with-google" type="button">Sign Up with google</button>
                 <div className="google">
                     <img className="google-logo" src={i1} alt="google"></img>
                 </div>
@@ -36,7 +36,7 @@ function MainSignup(){
                         placeholder="PASSWORD" />
                 </div>
                 <button className="About-us" type="submit">SUBMIT</button>
-                <div className="paragraph1">Already have an account? <Link to="/login">Log in</Link></div>
+                <div className="paragraph1">Already have an account? <Link to="/login">Log In</Link></div>
             </div>
         </div>
     </form>
