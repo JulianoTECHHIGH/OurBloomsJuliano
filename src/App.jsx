@@ -7,6 +7,7 @@ import Gallery from './pages/Gallery.jsx'
 import Signup from './pages/Signup.jsx'
 import Login from './pages/Login.jsx'
 import ForgotPass from './pages/ForgotPass.jsx'
+import Confirmation from './pages/confirmation.jsx'
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route path="/signup" element = {<Signup />}/>
         <Route path="/login" element = {<Login />}/>
         <Route path="/forgot-password" element = {<ForgotPass />}/>
+        <Route path="/email-confirmed" element={<Confirmation />}/>
       </Routes>
     </>
   )
