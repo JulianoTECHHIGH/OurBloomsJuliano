@@ -21,6 +21,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center;
 }
 
 .Background {
@@ -131,4 +132,8 @@
     color: black;
     width: auto;
     padding: 12px 24px;
+}
+
+.forgot-password-form .About-us {
+    margin-top: 24px;
 }

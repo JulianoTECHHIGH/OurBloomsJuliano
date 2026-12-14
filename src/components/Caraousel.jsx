@@ -11,7 +11,7 @@ function Caraousel () {
         <>
         <div className = "content">
             <p className = "caption1">Who we are</p>
-            <p className = "heading2">We're Our Blooms *copyright* and we're here to help you find your floral story. </p>
+            <p className = "heading2">We're Our Blooms and we're here to help you find your floral story. </p>
             <Button buttonName = "ABOUT US"/>
         </div>
         <section className = "caraousel">

@@ -1,6 +1,6 @@
-import i1 from '../assets/logo/image-1.png'
-import i2 from '../assets/logo/image-2.png'
-import i3 from '../assets/logo/image.png'
+import i1 from '../assets/logo/Image-1.png'
+import i2 from '../assets/logo/Image-2.png'
+import i3 from '../assets/logo/Image.png'
 
 function Header() {
     return(

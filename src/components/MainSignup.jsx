@@ -104,15 +104,6 @@ function MainSignup() {
             </div>
             <div className="Signup-container">
                 <div className="heading1">SIGN UP</div>
-                <div className="Sign-in-with-button">
-                    <button className="Sign-in-with-google" type="button" onClick={handleGoogleSignIn}>
-                        Sign Up with Google
-                    </button>
-                    <div className="google">
-                        <img className="google-logo" src={i1} alt="Google" />
-                    </div>
-                </div>
-                <div className="heading1">OR</div>
                 <div className="Form">
                     <div className="inputs">
                         <input className="username" type="text" value={username}
