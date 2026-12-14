@@ -1,6 +1,6 @@
 import i1 from "../assets/galleryFlower/Image.png"
 import i2 from "../assets/galleryFlower/Image2.png"
-import i3 from "../assets/galleryFlower/Image3.png"
+import i3 from "../assets/galleryFlower/image3.png"
 import i4 from "../assets/galleryFlower/Image4.png"
 import i5 from "../assets/galleryFlower/Image5.png"
 import i6 from "../assets/galleryFlower/Image6.png"
