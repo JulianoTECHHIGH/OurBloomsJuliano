@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { supabase } from '../database/supabase.js'
+import { supabase } from '../supabaseClient.js'
 import { AuthContext } from './AuthContext.jsx'
 
 export function AuthProvider({ children }) {
@@ -8,6 +8,12 @@ export function AuthProvider({ children }) {
     const [error, setError] = useState('')
 
     useEffect(() => {
+        if (!supabase) {
+            setLoading(false)
+            setError('Account features are unavailable because Supabase is not configured.')
+            return undefined
+        }
+
         let isMounted = true
         const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
             setUser(session?.user ?? null)
@@ -34,6 +40,7 @@ export function AuthProvider({ children }) {
     }, [])
 
     async function logOut() {
+        if (!supabase) return { error: new Error('Supabase is not configured.') }
         return supabase.auth.signOut()
     }
 

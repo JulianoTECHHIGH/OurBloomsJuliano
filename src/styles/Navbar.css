@@ -49,12 +49,19 @@
 
 .profile-link {
     display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .profileLogo {
-    width: 24px;
-    height: 24px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
     object-fit: contain;
+}
+
+.profile-link:has(.profileLogo[src*="http"]) .profileLogo {
+    object-fit: cover;
 }
 
 .menu-toggle {
