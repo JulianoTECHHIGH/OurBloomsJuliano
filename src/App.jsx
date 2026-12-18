@@ -4,12 +4,16 @@ import './App.css';
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Gallery from './pages/Gallery.jsx'
+import Shop from './pages/Shop.jsx'
 import Signup from './pages/Signup.jsx'
 import Login from './pages/Login.jsx'
 import ForgotPass from './pages/ForgotPass.jsx'
-import Confirmation from './pages/confirmation.jsx'
+import Confirmation from './pages/Confirmation.jsx'
 import NewPassword from './pages/NewPassword.jsx'
 import Account from './pages/Account.jsx'
+import Cart from './pages/Cart.jsx'
+import Checkout from './pages/Checkout.jsx'
+import OrderConfirmation from './pages/OrderConfirmation.jsx'
 
 function App() {
   return (
@@ -18,7 +22,11 @@ function App() {
       <Routes>
         <Route path="/" element ={<Home />}/>
         <Route path="/about" element ={<About />}/>
+        <Route path="/shop" element={<Shop />}/>
         <Route path="/gallery" element ={<Gallery />}/>
+        <Route path="/cart" element={<Cart />}/>
+        <Route path="/checkout" element={<Checkout />}/>
+        <Route path="/order-confirmation/:id" element={<OrderConfirmation />}/>
         <Route path="/signup" element = {<Signup />}/>
         <Route path="/login" element = {<Login />}/>
         <Route path="/forgot-password" element = {<ForgotPass />}/>

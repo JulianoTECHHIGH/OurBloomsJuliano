@@ -4,15 +4,11 @@ import { AuthContext } from './AuthContext.jsx'
 
 export function AuthProvider({ children }) {
     const [user, setUser] = useState(null)
-    const [loading, setLoading] = useState(true)
-    const [error, setError] = useState('')
+    const [loading, setLoading] = useState(Boolean(supabase))
+    const [error, setError] = useState(supabase ? '' : 'Account features are unavailable because Supabase is not configured.')
 
     useEffect(() => {
-        if (!supabase) {
-            setLoading(false)
-            setError('Account features are unavailable because Supabase is not configured.')
-            return undefined
-        }
+        if (!supabase) return undefined
 
         let isMounted = true
         const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {

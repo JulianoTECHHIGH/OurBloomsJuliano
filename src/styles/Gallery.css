@@ -1,10 +1,18 @@
+.gallery-services {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.35fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(24px, 5vw, 72px);
+    padding: 32px clamp(24px, 7vw, 80px) 64px;
+    text-align: left;
+}
+
 .galleryContainer{
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 40px;
-    padding: 0px 0px 0px 100px;
+    align-items: stretch;
+    gap: 24px;
+    min-width: 0;
 }
 
 .gallery-items{
@@ -14,12 +22,31 @@
 }
 
 .gallery-img{
+    display: block;
     width: 300px;
-    max-width: 100%;
+    max-width: min(100%, 520px);
     height: auto;
+    border-radius: 8px;
+    object-fit: cover;
 }
 
 .divider{
     color: #595959;
     width: 100%;
+}
+
+@media (max-width: 640px) {
+    .gallery-services {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .galleryContainer {
+        gap: 18px;
+    }
+
+    .galleryContainer .heading1 {
+        font-size: 24px;
+    }
 }

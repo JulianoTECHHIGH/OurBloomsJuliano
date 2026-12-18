@@ -7,43 +7,41 @@ import '../styles/Account.css'
 function Account() {
     const { user, loading, error: authError, logOut } = useAuth()
     const navigate = useNavigate()
-    const [username, setUsername] = useState('')
-    const [bio, setBio] = useState('')
+
+    useEffect(() => {
+        if (!loading && !user) navigate('/login', { replace: true })
+    }, [loading, user, navigate])
+
+    if (loading || !user) {
+        return <main className="account-page"><p className="account-loading">Loading your account…</p></main>
+    }
+
+    return <AccountProfile key={user.id} user={user} authError={authError} logOut={logOut} />
+}
+
+function AccountProfile({ user, authError, logOut }) {
+    const navigate = useNavigate()
+    const metadata = user.user_metadata ?? {}
+    const currentAvatar = metadata.avatar_url || metadata.picture || ''
+    const [username, setUsername] = useState(metadata.username ?? '')
+    const [bio, setBio] = useState(metadata.bio ?? '')
     const [avatarFile, setAvatarFile] = useState(null)
     const [avatarPreview, setAvatarPreview] = useState('')
     const [message, setMessage] = useState('')
     const [isSaving, setIsSaving] = useState(false)
     const [isSigningOut, setIsSigningOut] = useState(false)
 
-    const metadata = user?.user_metadata ?? {}
-    const currentAvatar = metadata.avatar_url || metadata.picture || ''
-
-    useEffect(() => {
-        if (!loading && !user) navigate('/login', { replace: true })
-    }, [loading, user, navigate])
-
-    useEffect(() => {
-        setUsername(user?.user_metadata?.username ?? '')
-        setBio(user?.user_metadata?.bio ?? '')
-    }, [user])
-
-    useEffect(() => {
-        if (!avatarFile) {
-            setAvatarPreview('')
-            return undefined
-        }
-
-        const previewUrl = URL.createObjectURL(avatarFile)
-        setAvatarPreview(previewUrl)
-        return () => URL.revokeObjectURL(previewUrl)
-    }, [avatarFile])
+    useEffect(() => () => {
+        if (avatarPreview) URL.revokeObjectURL(avatarPreview)
+    }, [avatarPreview])
 
     function handlePhotoChange(event) {
         const file = event.target.files?.[0]
         setMessage('')
         if (!file) return
-        if (!file.type.startsWith('image/')) {
-            setMessage('Choose an image file for your profile photo.')
+        const supportedImageTypes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/avif']
+        if (!supportedImageTypes.includes(file.type)) {
+            setMessage('Choose a JPG, PNG, WebP, GIF, or AVIF image for your profile photo.')
             event.target.value = ''
             return
         }
@@ -52,6 +50,8 @@ function Account() {
             event.target.value = ''
             return
         }
+        if (avatarPreview) URL.revokeObjectURL(avatarPreview)
+        setAvatarPreview(URL.createObjectURL(file))
         setAvatarFile(file)
     }
 
@@ -114,10 +114,6 @@ function Account() {
         navigate('/login')
     }
 
-    if (loading || !user) {
-        return <main className="account-page"><p className="account-loading">Loading your account…</p></main>
-    }
-
     const avatar = avatarPreview || currentAvatar
     const initials = (username || user.email || 'U').slice(0, 1).toUpperCase()
 
@@ -141,7 +137,7 @@ function Account() {
                         </div>
                         <label className="account-photo-button">
                             Change photo
-                            <input type="file" accept="image/*" onChange={handlePhotoChange} />
+                            <input type="file" accept=".jpg,.jpeg,.png,.webp,.gif,.avif" onChange={handlePhotoChange} />
                         </label>
                         <span className="account-photo-hint">Image files up to 5 MB</span>
                     </div>

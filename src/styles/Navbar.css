@@ -105,3 +105,7 @@
         background: white;
     }
 }
+
+.nav-links a:hover {
+    color: #496D4A;
+}

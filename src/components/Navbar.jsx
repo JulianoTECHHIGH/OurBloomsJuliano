@@ -5,11 +5,13 @@ import hamburger from '../assets/hamburger.png'
 import close from '../assets/close.png'
 import profile from '../assets/profile.png'
 import { useAuth } from '../context/AuthContext.jsx'
+import { useCart } from '../context/CartContext.jsx'
 import '../styles/Navbar.css'
 
 function Navbar() {
     const screenWidth = useScreenSize()
     const { user } = useAuth()
+    const { cartCount } = useCart()
     const [isMenuOpen, setIsMenuOpen] = useState(false)
     const isMobile = screenWidth < 768
     const accountPhoto = user?.user_metadata?.avatar_url || user?.user_metadata?.picture
@@ -40,6 +42,8 @@ function Navbar() {
                     <li><NavLink to="/" onClick={closeMenu}>Home</NavLink></li>
                     <li><NavLink to="/about" onClick={closeMenu}>About</NavLink></li>
                     <li><NavLink to="/gallery" onClick={closeMenu}>Gallery</NavLink></li>
+                    <li><NavLink to="/shop" onClick={closeMenu}>Shop</NavLink></li>
+                    <li><NavLink to="/cart" onClick={closeMenu}>Cart ({cartCount})</NavLink></li>
                     {!user && <li><NavLink to="/login" onClick={closeMenu}>Log in</NavLink></li>}
                     <li>
                         <NavLink className="profile-link" to={user ? '/account' : '/signup'} aria-label={user ? 'Your account' : 'Sign up'} onClick={closeMenu}>

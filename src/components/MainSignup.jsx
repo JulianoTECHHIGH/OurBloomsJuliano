@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import '../App.css'
 import '../styles/MainSignup.css'
-import i1 from '../assets/googleLogo.png'
 import i2 from '../assets/background.png'
 import { supabase } from '../supabaseClient.js'
 
@@ -15,25 +14,6 @@ function MainSignup() {
     const [message, setMessage] = useState('')
     const [isSubmitting, setIsSubmitting] = useState(false)
     const navigate = useNavigate()
-
-    async function handleGoogleSignIn() {
-        if (!supabase) {
-            setMessage('Sign up is unavailable because the Supabase connection is not configured.')
-            return
-        }
-
-        setMessage('')
-        try {
-            const { error } = await supabase.auth.signInWithOAuth({
-                provider: 'google',
-                options: { redirectTo: window.location.origin },
-            })
-
-            if (error) setMessage(error.message)
-        } catch (error) {
-            setMessage(error instanceof Error ? error.message : 'Could not connect with Google. Please try again.')
-        }
-    }
 
     async function handleSubmit(event) {
         event.preventDefault()
