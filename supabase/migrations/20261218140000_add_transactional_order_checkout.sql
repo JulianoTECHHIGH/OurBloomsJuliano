@@ -112,3 +112,4 @@ $$;
 
 revoke all on function public.create_order(text, text, text, text, jsonb) from public, anon;
 grant execute on function public.create_order(text, text, text, text, jsonb) to authenticated;
+notify pgrst, 'reload schema';
