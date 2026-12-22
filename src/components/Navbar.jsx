@@ -42,6 +42,7 @@ function Navbar() {
                     <li><NavLink to="/" onClick={closeMenu}>Home</NavLink></li>
                     <li><NavLink to="/about" onClick={closeMenu}>About</NavLink></li>
                     <li><NavLink to="/gallery" onClick={closeMenu}>Gallery</NavLink></li>
+                    {user && <li><NavLink to="/orders" onClick={closeMenu}>Orders</NavLink></li>}
                     <li><NavLink to="/cart" onClick={closeMenu}>Cart ({cartCount})</NavLink></li>
                     {!user && <li><NavLink to="/login" onClick={closeMenu}>Log in</NavLink></li>}
                     <li>

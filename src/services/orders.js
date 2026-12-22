@@ -22,3 +22,12 @@ export async function getOrderById(id) {
         .eq('id', id)
         .single()
 }
+
+export async function getOrdersByUserId(userId) {
+    if (!supabase) return { data: null, error: new Error('Supabase is not configured.') }
+    return supabase
+        .from('orders')
+        .select('*, order_items(*, products(name, image_url))')
+        .eq('user_id', userId)
+        .order('created_at', { ascending: false })
+}

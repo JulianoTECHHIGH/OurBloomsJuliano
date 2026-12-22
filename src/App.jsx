@@ -13,6 +13,7 @@ import Account from './pages/Account.jsx'
 import Cart from './pages/Cart.jsx'
 import Checkout from './pages/Checkout.jsx'
 import OrderConfirmation from './pages/OrderConfirmation.jsx'
+import Orders from './pages/Orders.jsx'
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
         <Route path="/gallery" element ={<Gallery />}/>
         <Route path="/cart" element={<Cart />}/>
         <Route path="/checkout" element={<Checkout />}/>
+        <Route path="/orders" element={<Orders />}/>
         <Route path="/order-confirmation/:id" element={<OrderConfirmation />}/>
         <Route path="/signup" element = {<Signup />}/>
         <Route path="/login" element = {<Login />}/>
