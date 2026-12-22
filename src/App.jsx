@@ -1,10 +1,9 @@
-import {Routes, Route} from 'react-router'
+import {Navigate, Routes, Route} from 'react-router'
 import Navbar from './components/Navbar.jsx'
 import './App.css';
 import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Gallery from './pages/Gallery.jsx'
-import Shop from './pages/Shop.jsx'
 import Signup from './pages/Signup.jsx'
 import Login from './pages/Login.jsx'
 import ForgotPass from './pages/ForgotPass.jsx'
@@ -22,7 +21,7 @@ function App() {
       <Routes>
         <Route path="/" element ={<Home />}/>
         <Route path="/about" element ={<About />}/>
-        <Route path="/shop" element={<Shop />}/>
+        <Route path="/shop" element={<Navigate to="/gallery" replace />}/>
         <Route path="/gallery" element ={<Gallery />}/>
         <Route path="/cart" element={<Cart />}/>
         <Route path="/checkout" element={<Checkout />}/>

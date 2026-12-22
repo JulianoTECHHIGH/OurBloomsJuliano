@@ -1,37 +1,14 @@
-import i1 from "../assets/galleryFlower/Image.png"
-import i2 from "../assets/galleryFlower/Image2.png"
-import i3 from "../assets/galleryFlower/image3.png"
-import i4 from "../assets/galleryFlower/Image4.png"
-import i5 from "../assets/galleryFlower/Image5.png"
-import i6 from "../assets/galleryFlower/Image6.png"
-import i7 from "../assets/galleryFlower/Image7.png"
-import i8 from "../assets/galleryFlower/Image8.png"
-import i9 from "../assets/galleryFlower/Image9.png"
 import c1 from "../assets/galServices/c1.png"
 import c2 from "../assets/galServices/c2.png"
 import c3 from "../assets/galServices/c3.png"
+import ShopProducts from './ShopProducts.jsx'
 import "../styles/Gallery.css"
 import '../App.css'
 
 function GalleryContainer() {
     return(
         <>
-        <div className = "about">
-            <h2 className = "caption1">Seasonal Arrangements</h2>
-            <div className= "galleryContainer">
-                <div className="gallery-items">
-                    <div><p className="caption2">Dawn Bloom</p><p className="heading4">$55/Bunch</p><img className="gallery-img" src={i1} alt="Dawn Bloom bouquet" /></div>
-                    <div><p className="caption2">Solstice Stems</p><p className="heading4">$30/Bunch</p><img className="gallery-img" src={i2} alt="Solstice Stems bouquet" /></div>
-                    <div><p className="caption2">Whisper Greens</p><p className="heading4">$120/Bunch</p><img className="gallery-img" src={i3} alt="Whisper Greens arrangement" /></div>
-                    <div><p className="caption2">Clarity Petals</p><p className="heading4">$55/Bunch</p><img className="gallery-img" src={i4} alt="Clarity Petals bouquet" /></div>
-                    <div><p className="caption2">River Stone</p><p className="heading4">$30/Bunch</p><img className="gallery-img" src={i5} alt="River Stone arrangement" /></div>
-                    <div><p className="caption2">Moonlit Meadow</p><p className="heading4">$120/Bunch</p><img className="gallery-img" src={i6} alt="Moonlit Meadow bouquet" /></div>
-                    <div><p className="caption2">Ember Leaf</p><p className="heading4">$55/Bunch</p><img className="gallery-img" src={i7} alt="Ember Leaf arrangement" /></div>
-                    <div><p className="caption2">Skyline Bloom</p><p className="heading4">$75/Bunch</p><img className="gallery-img" src={i8} alt="Skyline Bloom bouquet" /></div>
-                    <div><p className="caption2">Still Waters</p><p className="heading4">$250/Bunch</p><img className="gallery-img" src={i9} alt="Still Waters arrangement" /></div>
-                </div>
-            </div>
-        </div>
+        <ShopProducts />
         <div className = "about">
             <h2 className = "caption1">SERVICES</h2>
             <div className = "galleryContainer">

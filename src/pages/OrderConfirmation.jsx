@@ -43,7 +43,7 @@ function OrderConfirmation() {
                 <p className="shop-eyebrow">ORDER LOOKUP</p>
                 <h1>Order not found</h1>
                 <p>This order may not exist or may belong to another account.</p>
-                <Link className="shop-button link-button" to="/shop">Keep shopping</Link>
+                <Link className="shop-button link-button" to="/gallery">Keep shopping</Link>
             </main>
         )
     }
@@ -66,7 +66,7 @@ function OrderConfirmation() {
                 <div className="checkout-total"><span>Order total</span><strong>{formatPrice(order.total)}</strong></div>
                 <div className="delivery-address"><strong>Delivering to</strong><p>{order.customer_name}<br />{order.address}<br />{order.email}<br />{order.phone}</p></div>
             </section>
-            <Link className="shop-button link-button" to="/shop">Keep shopping</Link>
+            <Link className="shop-button link-button" to="/gallery">Keep shopping</Link>
         </main>
     )
 }

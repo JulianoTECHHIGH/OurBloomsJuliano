@@ -17,7 +17,7 @@ function Cart() {
             {cartItems.length === 0 ? (
                 <section className="empty-cart">
                     <p>Your cart is empty.</p>
-                    <Link className="shop-button link-button" to="/shop">Explore the shop</Link>
+                    <Link className="shop-button link-button" to="/gallery">Explore arrangements</Link>
                 </section>
             ) : (
                 <>
@@ -47,7 +47,7 @@ function Cart() {
                         <strong>{formatPrice(cartTotal)}</strong>
                     </section>
                     <div className="cart-actions">
-                        <Link className="text-link" to="/shop">Continue shopping</Link>
+                        <Link className="text-link" to="/gallery">Continue shopping</Link>
                         <Link className={`shop-button link-button${hasUnavailableItems ? ' checkout-disabled' : ''}`} to="/checkout" aria-disabled={hasUnavailableItems} onClick={(event) => {
                             if (hasUnavailableItems) event.preventDefault()
                         }}>Continue to checkout</Link>
